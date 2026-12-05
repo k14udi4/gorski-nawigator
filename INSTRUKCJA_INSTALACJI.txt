@@ -1,0 +1,17 @@
+GORSKI NAWIGATOR — INSTALACJA PWA NA ANDROIDZIE
+
+1. Opublikuj zawartosc tego folderu na hostingu HTTPS (np. Netlify Drop).
+2. Otworz otrzymany adres HTTPS w Google Chrome na telefonie, z dostepem do internetu.
+3. Poczekaj na pelne zaladowanie strony i zapisanie zasobow offline.
+4. Wybierz przycisk „Zainstaluj” albo menu Chrome > „Zainstaluj aplikacje” / „Dodaj do ekranu glownego”.
+5. Uruchom aplikacje z nowej ikony.
+6. Wlacz tryb samolotowy i sprawdz funkcje Kryzys, Trasa oraz Plecak.
+
+WAZNE:
+- PWA i Service Worker wymagaja HTTPS (wyjatek: localhost).
+- Pierwsze otwarcie i zapis plikow wymaga internetu.
+- Po instalacji silnik algorytmow i dane sa lokalne.
+- Aplikacja nie zawiera map kafelkowych ani mapy GPS offline.
+- To narzedzie pomocnicze, nie zastepuje mapy, oceny warunkow ani ratownikow.
+
+W razie zagrozenia zycia: 985, +48 601 100 300 lub 112.

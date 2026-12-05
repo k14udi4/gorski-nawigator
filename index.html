@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0d2233">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Górski Nawigator">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <title>Górski Nawigator</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d2233'/%3E%3Cpath d='M6 50 24 20l9 14 7-9 18 25z' fill='%23dbe9ee'/%3E%3Cpath d='M24 20l-6 10 6-3 4 5z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-view="home">
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <div class="chrome">
+    <div class="sosbar" role="region" aria-label="Numery alarmowe">
+      <span class="sosbar-label">🆘 <span class="sos-long">W razie zagrożenia życia dzwoń:</span></span>
+      <a href="tel:985">985</a>
+      <a href="tel:+48601100300">+48 601 100 300</a>
+      <a href="tel:112">112</a>
+    </div>
+    <nav class="topnav" aria-label="Główna nawigacja">
+      <a class="brand" href="#/" aria-label="Górski Nawigator, strona główna">
+        <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><path d="M4 52 24 18l10 16 8-10 18 28z" fill="currentColor"/><path d="M24 18l-6 11 6-3 4 6z" fill="#fff" opacity=".9"/></svg>
+        <span>Górski Nawigator</span>
+      </a>
+      <ul class="tabs">
+        <li><a href="#/" data-nav="home">Start</a></li>
+        <li><a href="#/kryzys" data-nav="crisis">Kryzys</a></li>
+        <li><a href="#/trasa" data-nav="plan">Trasa</a></li>
+        <li><a href="#/plecak" data-nav="pack">Plecak</a></li>
+      </ul>
+      <span id="network-status" class="network-status" role="status">Online</span>
+      <button id="install-app" class="install-app" type="button" hidden>Zainstaluj</button>
+    </nav>
+  </div>
+
+  <header class="hero">
+    <svg class="hero-art" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#0a1a2b"/>
+          <stop offset="0.5" stop-color="#17435e"/>
+          <stop offset="1" stop-color="#e8955e"/>
+        </linearGradient>
+        <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e8ea3"/><stop offset="1" stop-color="#3b5f78"/></linearGradient>
+        <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f5670"/><stop offset="1" stop-color="#1c3b52"/></linearGradient>
+        <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17374b"/><stop offset="1" stop-color="#0d2233"/></linearGradient>
+      </defs>
+      <rect width="1440" height="520" fill="url(#sky)"/>
+      <g fill="#ffffff" opacity=".75">
+        <circle cx="120" cy="40" r="1.6"/><circle cx="260" cy="92" r="1.2"/><circle cx="410" cy="30" r="1.8"/>
+        <circle cx="560" cy="74" r="1.2"/><circle cx="700" cy="24" r="1.5"/><circle cx="880" cy="80" r="1.3"/>
+        <circle cx="1040" cy="36" r="1.7"/><circle cx="1190" cy="96" r="1.2"/><circle cx="1330" cy="28" r="1.6"/>
+        <circle cx="340" cy="140" r="1.1"/><circle cx="780" cy="130" r="1.3"/><circle cx="1260" cy="150" r="1.1"/>
+      </g>
+      <circle cx="1130" cy="300" r="46" fill="#ffd9a8" opacity=".88"/>
+      <circle cx="1130" cy="300" r="76" fill="#ffd9a8" opacity=".17"/>
+      <g transform="translate(0 170)">
+        <path d="M0 250 120 190l90 50 110-90 100 80 120-110 130 120 90-70 120 100 110-80 110 90 120-120 130 130 90-60 100 70 90-50 80 60v90H0z" fill="url(#m1)"/>
+        <path d="M540 120 583 160 566 156 553 169 540 154 526 167 512 153 496 160z" fill="#ffffff" opacity=".92"/>
+        <path d="M320 150 357 181 342 177 330 188 318 175 305 186 283 181z" fill="#ffffff" opacity=".88"/>
+        <path d="M120 190 148 214 134 211 124 220 114 209 98 214z" fill="#ffffff" opacity=".8"/>
+        <path d="M0 290 90 230l100 60 120-80 110 90 130-100 110 90 140-110 120 110 100-60 140 100 120-90 120 80V360H0z" fill="url(#m2)"/>
+        <path d="M0 330l120-50 110 40 130-60 150 70 130-50 120 60 140-70 120 60 140-40 140 50 140-40V360H0z" fill="url(#m3)"/>
+      </g>
+    </svg>
+    <div class="hero-inner">
+      <h1 id="page-title" tabindex="-1">Górski Nawigator</h1>
+      <p id="page-lead">Narzędzie pomocnicze dla turystów w polskich górach. Wybierz, czego potrzebujesz.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== START ============================== -->
+    <section id="view-home" class="view" data-title="Górski Nawigator"
+             data-lead="Narzędzie pomocnicze dla turystów w polskich górach. Wybierz, czego potrzebujesz.">
+      <div class="mode-grid">
+        <a class="mode-card" data-mode="crisis" href="#/kryzys">
+          <span class="mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 8.2 8 9 4.8-.8 8-4.5 8-9V6z"/><path d="M12 8v5"/><path d="M12 16.4v.1"/></svg>
+          </span>
+          <span class="mode-title">Sytuacja kryzysowa</span>
+          <span class="mode-desc">Najbliższe schronienie i numery alarmowe, gdy coś poszło nie tak.</span>
+          <span class="chips"><span>Numery alarmowe</span><span>Wskazanie miejsca</span><span>Co się stało</span></span>
+          <span class="mode-go" aria-hidden="true">Otwórz <span class="arrow">→</span></span>
+        </a>
+        <a class="mode-card" data-mode="plan" href="#/trasa">
+          <span class="mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg>
+          </span>
+          <span class="mode-title">Zaplanuj trasę</span>
+          <span class="mode-desc">Pętle i trasy w limicie czasu, z profilem wysokości i czasem każdego etapu.</span>
+          <span class="chips"><span>Punkt startu i mety</span><span>Czas</span></span>
+          <span class="mode-go" aria-hidden="true">Otwórz <span class="arrow">→</span></span>
+        </a>
+        <a class="mode-card" data-mode="pack" href="#/plecak">
+          <span class="mode-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6.5V6a3 3 0 0 1 6 0v.5"/><rect x="5" y="6.5" width="14" height="14.5" rx="4"/><path d="M9 13h6"/><path d="M9.5 17h5"/></svg>
+          </span>
+          <span class="mode-title">Spakuj plecak</span>
+          <span class="mode-desc">Zestaw o największej przydatności w warunkach, w jakich wyruszasz.</span>
+          <span class="chips"><span>Pora roku</span><span>Temperatura</span><span>Długość trasy</span><span>Pojemność plecaka</span></span>
+          <span class="mode-go" aria-hidden="true">Otwórz <span class="arrow">→</span></span>
+        </a>
+      </div>
+      <p class="home-note">Aplikacja podpowiada, ale nie zastępuje mapy, oceny warunków ani służb ratunkowych.
+        Dane szlaków są uproszczone i wymagają weryfikacji przed prawdziwą wycieczką.</p>
+    </section>
+
+    <!-- ============================== KRYZYS ============================== -->
+    <section id="view-crisis" class="view" hidden data-title="Sytuacja kryzysowa"
+             data-lead="Zachowaj spokój. Najpierw numery alarmowe, potem znajdziemy najbliższe bezpieczne miejsce.">
+      <div class="panel panel-sos">
+        <h2 class="panel-title"><span class="step step-sos">!</span> Numery alarmowe</h2>
+        <div id="sos-numbers" class="sos-grid"></div>
+        <p class="hint">Jeśli ktoś jest ranny albo zagrożone jest życie, zadzwoń od razu. Podaj, gdzie jesteś i co się stało.</p>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">1</span> Co się stało? <small>(opcjonalnie, dobierze wskazówki)</small></h2>
+        <div id="incident-grid" class="choice-grid" role="radiogroup" aria-label="Co się stało"></div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">2</span> Gdzie jesteś?</h2>
+        <div id="crisis-place"></div>
+        <p class="hint">Wybierz najbliższe znane miejsce: schronisko, szczyt, przełęcz lub miejscowość. Możesz wpisać nazwę albo przejrzeć listę pasm.</p>
+      </div>
+
+      <div class="actions">
+        <button id="crisis-go" class="btn btn-primary" type="button" disabled>Znajdź najbliższe schronienie</button>
+        <p id="crisis-need" class="need" role="status"></p>
+      </div>
+      <div id="crisis-result" class="result-slot" aria-live="polite"></div>
+    </section>
+
+    <!-- ============================== TRASA ============================== -->
+    <section id="view-plan" class="view" hidden data-title="Zaplanuj trasę"
+             data-lead="Wybierz punkt startu, metę i czas. Pokażemy trasy najlepiej wykorzystujące Twój czas.">
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">1</span> Punkt startu</h2>
+        <div id="plan-start"></div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">2</span> Meta</h2>
+        <label class="switch">
+          <input id="plan-loop" type="checkbox" checked>
+          <span class="switch-track" aria-hidden="true"></span>
+          <span class="switch-label">Wróć do punktu startu <small>(pętla)</small></span>
+        </label>
+        <div id="plan-finish-wrap" hidden>
+          <div id="plan-finish"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">3</span> Czas</h2>
+        <div class="slider-block">
+          <div class="slider-read"><output id="plan-time-out" for="plan-time">5 h</output><span id="plan-time-note" class="slider-note"></span></div>
+          <input id="plan-time" class="slider slider-route" type="range" min="0.5" max="12" step="0.25" value="5" aria-label="Czas na trasę w godzinach">
+          <div class="slider-scale"><span>30 min</span><span>6 h</span><span>12 h</span></div>
+          <div id="plan-time-chips" class="quick-chips" aria-label="Szybki wybór czasu"></div>
+        </div>
+      </div>
+
+      <details class="panel panel-optional" id="plan-via-details">
+        <summary><span class="step step-opt">+</span> Punkty obowiązkowe <small>(opcjonalnie)</small></summary>
+        <p class="hint">Trasa przejdzie przez każdy wybrany punkt. Można dodać do <span id="plan-via-max">5</span>.</p>
+        <div id="plan-via-picker"></div>
+        <ul id="plan-via-list" class="via-list" aria-label="Wybrane punkty obowiązkowe"></ul>
+      </details>
+
+      <div class="actions">
+        <button id="plan-go" class="btn btn-primary" type="button" disabled>Szukaj tras</button>
+        <p id="plan-need" class="need" role="status"></p>
+      </div>
+      <div id="plan-result" class="result-slot" aria-live="polite"></div>
+    </section>
+
+    <!-- ============================== PLECAK ============================== -->
+    <section id="view-pack" class="view" hidden data-title="Spakuj plecak"
+             data-lead="Podaj warunki wycieczki, a dobierzemy zestaw o największej przydatności, który zmieści się w plecaku.">
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">1</span> Pora roku</h2>
+        <div id="season-grid" class="choice-grid choice-grid-4" role="radiogroup" aria-label="Pora roku"></div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">2</span> Temperatura</h2>
+        <div class="slider-block">
+          <div class="slider-read"><output id="pack-temp-out" for="pack-temp">10 °C</output><span id="pack-temp-note" class="slider-note"></span></div>
+          <input id="pack-temp" class="slider slider-temp" type="range" min="-25" max="35" step="1" value="10" aria-label="Przewidywana temperatura w stopniach Celsjusza">
+          <div class="slider-scale"><span>−25 °C</span><span>5 °C</span><span>15 °C</span><span>35 °C</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">3</span> Długość trasy</h2>
+        <div class="slider-block">
+          <div class="slider-read"><output id="pack-hours-out" for="pack-hours">5 h</output><span id="pack-hours-note" class="slider-note"></span></div>
+          <input id="pack-hours" class="slider slider-pack" type="range" min="0.5" max="14" step="0.5" value="5" aria-label="Długość trasy w godzinach">
+          <div class="slider-scale"><span>30 min</span><span>3 h</span><span>7 h</span><span>14 h</span></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2 class="panel-title"><span class="step">4</span> Pojemność plecaka</h2>
+        <div class="slider-block">
+          <div class="slider-read"><output id="pack-limit-out" for="pack-limit">7 kg</output><span class="slider-note">limit wagi całego zestawu</span></div>
+          <input id="pack-limit" class="slider slider-pack" type="range" min="2" max="100" step="0.5" value="7" aria-label="Limit wagi plecaka w kilogramach">
+          <div class="slider-scale"><span>2 kg</span><span>10 kg</span><span>100 kg</span></div>
+          <p class="hint">Liczy się udźwig (kilogramy), a nie litry. Przedmioty obowiązkowe (apteczka, mapa, latarka, folia NRC, woda) zawsze są w zestawie.</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="pack-go" class="btn btn-primary" type="button" disabled>Dobierz zestaw</button>
+      </div>
+      <div id="pack-result" class="result-slot" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Górski Nawigator to narzędzie pomocnicze. W razie zagrożenia życia dzwoń: <strong>985</strong>, <strong>+48 601 100 300</strong> lub <strong>112</strong>.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="bundle.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
