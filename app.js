@@ -79,6 +79,13 @@
   }
 
   async function api(path, body) {
+    // Wersja PWA jest samodzielna: zawsze korzysta z lokalnego silnika JS.
+    // Dzięki temu aplikacja z GitHub Pages nie zależy od Pythona ani od laptopa.
+    // Serwerowe API jest używane wyłącznie w wariancie, w którym engine.js nie został dołączony.
+    if (window.GorskiEngine && typeof window.GorskiEngine.handle === "function") {
+      return await offlineFallback(path, body);
+    }
+
     let response;
     try {
       response = await fetch(path, body === undefined ? {} : {
@@ -90,7 +97,6 @@
       return await offlineFallback(path, body);
     }
 
-    // Na hostingu statycznym nie ma API Pythona: 404 oznacza użycie silnika lokalnego.
     if (response.status === 404 && path.startsWith("/api/")) {
       return await offlineFallback(path, body);
     }

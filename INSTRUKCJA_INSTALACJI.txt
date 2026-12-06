@@ -1,6 +1,6 @@
 GORSKI NAWIGATOR — INSTALACJA PWA NA ANDROIDZIE
 
-1. Opublikuj zawartosc tego folderu na hostingu HTTPS (np. Netlify Drop).
+1. Opublikuj zawartosc tego folderu na GitHub Pages (instrukcja: GitHub Pages).
 2. Otworz otrzymany adres HTTPS w Google Chrome na telefonie, z dostepem do internetu.
 3. Poczekaj na pelne zaladowanie strony i zapisanie zasobow offline.
 4. Wybierz przycisk „Zainstaluj” albo menu Chrome > „Zainstaluj aplikacje” / „Dodaj do ekranu glownego”.
@@ -10,7 +10,7 @@ GORSKI NAWIGATOR — INSTALACJA PWA NA ANDROIDZIE
 WAZNE:
 - PWA i Service Worker wymagaja HTTPS (wyjatek: localhost).
 - Pierwsze otwarcie i zapis plikow wymaga internetu.
-- Po instalacji silnik algorytmow i dane sa lokalne.
+- Aplikacja PWA korzysta z lokalnego silnika JavaScript i danych; nie wymaga uruchomionego laptopa ani serwera Python.
 - Aplikacja nie zawiera map kafelkowych ani mapy GPS offline.
 - To narzedzie pomocnicze, nie zastepuje mapy, oceny warunkow ani ratownikow.
 

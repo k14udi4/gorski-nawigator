@@ -1,5 +1,5 @@
 /* Service Worker Górskiego Nawigatora: lokalne pliki i dane są dostępne bez sieci. */
-const CACHE_NAME = "gorski-nawigator-v2";
+const CACHE_NAME = "gorski-nawigator-v3";
 const APP_FILES = [
   "./",
   "./index.html",
